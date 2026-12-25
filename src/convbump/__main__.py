@@ -121,13 +121,13 @@ def convbump(verbose: bool) -> None:
     "--strict",
     is_flag=True,
     default=False,
-    help="Fail if non-Conventinal commits are found",
+    help="Fail if non-Conventional commits are found",
 )
 @click.option(
     "--ignore-pattern",
     is_flag=False,
     multiple=True,
-    help="Commits with containing this pattern will be ignored",
+    help="Commits containing this pattern will be ignored",
 )
 @click.option(
     "--extra-dir",
@@ -182,13 +182,13 @@ def version(
     "--strict",
     is_flag=True,
     default=False,
-    help="Fail if non-Conventinal commits are found",
+    help="Fail if non-Conventional commits are found",
 )
 @click.option(
     "--ignore-pattern",
     is_flag=False,
     multiple=True,
-    help="Commits with containing this pattern will be ignored",
+    help="Commits containing this pattern will be ignored",
 )
 @click.option(
     "--extra-dir",
