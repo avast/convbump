@@ -16,7 +16,7 @@ logger = logging.getLogger(__name__)
 TAG_REGEX = re.compile(
     r"""^
         refs/tags/                  # literal 'refs/tags/
-        (?:                         # Optional non-campturing group with the scope
+        (?:                         # Optional non-capturing group with the scope
             (?P<scope>.*)           # Optional scope
             /                       # Literal '/' (delimiter)
         )?
@@ -90,11 +90,11 @@ class Git:
         self, from_tag: Optional[bytes], to_tag: Optional[bytes] = None
     ) -> List[Commit]:
         """List commits from `from_tag` to `to_tag`. If `to_tag` is None,
-        list commits until the latest commits.
+        list commits until the latest commit.
 
-        If `from_tag` list commits from the first commits.
+        If `from_tag` is None, list commits from the first commit.
 
-        If `from_tag` and `to_tag` is None, list all commits.
+        If `from_tag` and `to_tag` are None, list all commits.
 
         `from_tag` and `to_tag` must be a full tag name:
 
